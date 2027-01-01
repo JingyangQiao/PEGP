@@ -21,8 +21,8 @@ conda activate pegp
 
 ## Data preparation
 
-If you already have CIFAR-100 or ImageNet-R or Domainnet, pass your dataset path to  `.data.root` in each 
-```config/base/*.yaml``` file, namely ```config/base/cifar100_order1.yaml```, ```config/base/imagenet-r_order1.yaml``` and ```config/base/domainnet_order1.yaml```.
+If you already have CIFAR-100 or ImageNet-R, pass your dataset path to  `.data.root` in each 
+```config/base/*.yaml``` file, namely ```config/base/cifar100_order1.yaml```, ```config/base/imagenet-r_order1.yaml```.
 
 ## Training
 
@@ -60,21 +60,6 @@ Change extends in ```config/vit_lora.yaml``` to ```./base/imagenet-r_order1.yaml
 python main.py --config vit_lora.json
 ```
 
-**5-Split-DomainNet (Adapter)**
-
-Change extends in ```config/vit_adapter.yaml``` to ```./base/domainnet_order1.yaml```
-
-```
-python main.py --config vit_adapter.json
-```
-
-**5-Split-DomainNet (LoRA)**
-
-Change extends in ```config/vit_lora.yaml``` to ```./base/domainnet_order1.yaml```
-
-```
-python main.py --config vit_lora.json
-```
 
 ## Thanks
 
