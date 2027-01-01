@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import Callable, List, Optional
 
 from continuum import ClassIncremental
-from continuum.datasets import CIFAR100, ImageNet100, DomainNet
+from continuum.datasets import CIFAR100, ImageNet100
 from continuum.datasets.base import _ContinuumDataset as Dataset
 from continuum.scenarios.base import _BaseScenario as Scenario
 from omegaconf import DictConfig
@@ -93,8 +93,6 @@ class DataModule(DataModuleABC):
             dataset = CIFAR100(root, train=train, download=True)
         elif name == "imagenet-r":
             dataset = ImageNetR(root, train=train, download=True)
-        elif name == "domainnet":
-            dataset = DomainNet(root, train=train, download=True)
         else:
             raise ValueError(f"Unknown dataset {name}.")
         return dataset
