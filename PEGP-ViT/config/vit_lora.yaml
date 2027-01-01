@@ -1,7 +1,6 @@
 extends:
 #  - ./base/cifar100_order1.yaml
   - ./base/imagenet-r_order1.yaml
-#  - ./base/domainnet_order1.yaml
 module:
   model:
     backbone: ViT-B_16
